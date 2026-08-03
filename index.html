@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>Hungry Monster: Feed Me CVC Words</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="game" class="game" aria-label="Hungry Monster word game">
+    <section class="hud lives-panel" aria-label="Lives">
+      <span class="hud-label">Lives</span><div id="hearts" class="hearts"></div>
+    </section>
+    <section class="instruction">
+      <h1>Feed the monster CVC words!</h1>
+      <p>Drag the words to its mouth.</p>
+    </section>
+    <section class="hud score-panel" aria-live="polite">
+      <span id="score">Score: 0</span><strong id="progress">0 / 5</strong>
+    </section>
+    <div id="word-layer" class="word-layer"></div>
+    <div id="monster-mouth-zone" aria-label="Monster's mouth"></div>
+    <div id="overlay" class="overlay" hidden>
+      <section class="result-card" role="dialog" aria-modal="true" aria-labelledby="result-title">
+        <div class="star">★</div><h2 id="result-title"></h2><p id="result-message"></p>
+        <strong id="result-score"></strong><button id="restart-button" type="button"></button>
+      </section>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
